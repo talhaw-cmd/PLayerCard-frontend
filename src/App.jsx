@@ -10,7 +10,7 @@ const App = () => {
   const [search, setsearch] = useState("")
 
   const adduser = () => {
-    axios.post("http://playercard-backend-production.up.railway.app/add", { title, desc })
+    axios.post("https://playercard-backend-production.up.railway.app/add", { title, desc })
       .then(res => {
         alert(`User Added title: ${title}`)
         settitle("")
@@ -21,7 +21,7 @@ const App = () => {
   }
 
   const deluser = (id) => {
-    axios.get(`http://playercard-backend-production.up.railway.app/delete/${id}`)
+    axios.get(`https://playercard-backend-production.up.railway.app/delete/${id}`)
       .then(res => {
         alert(`User deleted ${id}`)
         fetchUsers();
@@ -31,7 +31,7 @@ const App = () => {
   }
 
   const updateuser = (id) => {
-    axios.put(`http://playercard-backend-production.up.railway.app/update/${id}`, { title: title, desc: desc })
+    axios.put(`https://playercard-backend-production.up.railway.app/update/${id}`, { title: title, desc: desc })
       .then(res => {
         alert(`User updated ${id}`)
         fetchUsers();
@@ -41,7 +41,7 @@ const App = () => {
   }
 
   const fetchUsers = () => {
-    axios.get("http://playercard-backend-production.up.railway.app/")
+    axios.get("https://playercard-backend-production.up.railway.app/")
       .then(res => setusers(res.data))
       .catch(err => console.error(err));
   };
