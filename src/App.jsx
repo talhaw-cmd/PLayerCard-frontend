@@ -59,8 +59,8 @@ const App = () => {
       <section>
 
         <div className='div'>
-          <h1 className='text-white text-center text-2xl mb-2'>Players Collection</h1>
-          <input type="text" placeholder='Enter Title...'
+          <h1 className='text-white text-center text-2xl mb-2'>Players <br /> Collection</h1>
+          <input type="text" placeholder='Enter Name...'
             value={title}
             onChange={(e) => { settitle(e.target.value) }}
           />

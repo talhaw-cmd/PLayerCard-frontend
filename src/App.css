@@ -15,7 +15,8 @@ label{
   color: white;
 }
 .div{
-  width: 30rem;
+  width: 100%;
+  max-width: 30rem;
   height: auto;
   display: flex;
   flex-direction: column;
@@ -24,7 +25,13 @@ label{
   border: 1px solid rgb(71, 71, 71);
   padding: 2rem;
 }
+.div h1{
+  font-size: clamp(20px, 6vw, 40px);
+  font-weight: bold;
+}
 input{
+  width: 100%;
+  max-width: 500px;
   color: rgb(119, 119, 119);
   padding: .5rem .5rem;
   outline: none;
@@ -72,6 +79,7 @@ ul li{
   align-items: center;
   padding: 1rem;
   color: white;
+  flex-grow: 1;
   border: 1px solid rgb(78, 78, 78);
 }
 img{
@@ -109,3 +117,15 @@ img{
   border: 1px solid rgb(128, 83, 0);
   color: rgb(128, 83, 0);
 }
+
+
+  /* @media screen and (max-width: 500px) {
+      .div{
+        width: 20rem;
+      }
+  }
+    @media screen and (max-width: 350px) {
+      .div{
+        width: 10rem;
+      }
+  } */
